@@ -2,6 +2,10 @@
 
 Plan a sheet or lumber purchase with four editable cut lists and a Python checker that runs offline with the standard library. Open the CSVs in Excel or Google Sheets, map the columns in your nesting software, or inspect the dimensioned bookcase DXF at 1:1 in LibreCAD or QCAD.
 
+![Cut layout for the bookcase: two sides, a top, a bottom, four shelves and three rails on one 96 × 48 in sheet](examples/bookcase-sheet-1.svg)
+
+*The bookcase below, cut from one 4×8 sheet. Gray areas are offcuts.*
+
 | Project | Parts | Stock for the layouts below |
 | --- | ---: | --- |
 | [Open-back bookcase](templates/4x8-shop-bookcase-2d.csv) | 11 | One 96 × 48 in sheet, 23/32 in thick |
@@ -19,10 +23,12 @@ templates/
   shop-cabinet-metric-2440x1220-2d.csv
 examples/
   bookcase-sheet-1-sample.dxf
+  bookcase-sheet-1.svg
 reference/
   plywood-thickness-and-kerf-chart.md
 scripts/
   check_cutlist.py
+  LICENSE
 LICENSE
 ```
 
@@ -109,8 +115,8 @@ The [shop reference](reference/plywood-thickness-and-kerf-chart.md) includes met
 
 ## License
 
-[CC0 1.0](LICENSE) covers the templates, drawing, reference and README. The [Python checker](scripts/check_cutlist.py) uses the [MIT License](LICENSE).
+[CC0 1.0](LICENSE) covers the templates, drawings, reference and README. The [Python checker](scripts/check_cutlist.py) uses the [MIT License](scripts/LICENSE).
 
 ## Interactive Viewer / Related Tools
 
-I maintain [PlywoodCutList](https://plywoodcutlist.com/), where you can paste sheet rows or enter lumber cuts to preview layouts locally in your browser. The basic 2D and 1D planners are free to use without signing in, as is the [thickness and kerf chart](https://plywoodcutlist.com/guides/plywood-thickness-and-saw-kerf-chart).
+I maintain [PlywoodCutList](https://plywoodcutlist.com/), where you can paste a sheet CSV or enter lumber cuts to preview layouts locally in your browser. Copy the header row too, and the planner reads the grain locks and material thickness. Switch to mm before pasting the metric list. The basic 2D and 1D planners are free to use without signing in, as is the [thickness and kerf chart](https://plywoodcutlist.com/guides/plywood-thickness-and-saw-kerf-chart).

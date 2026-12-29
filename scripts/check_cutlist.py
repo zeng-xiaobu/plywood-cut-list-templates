@@ -262,6 +262,9 @@ def main():
     parser.add_argument("--kerf", help="CSV blade width, e.g. 3/32 or 2.2")
     parser.add_argument("--trim", help="CSV trim per edge or stick end, including trim cut")
     args = parser.parse_args()
+    # A console that cannot show a character in a name must not fail a valid list.
+    for stream in (sys.stdout, sys.stderr):
+        stream.reconfigure(errors="backslashreplace")
     files = []
     for path in args.files:
         # PowerShell passes wildcards literally. Never silently skip a missing file.

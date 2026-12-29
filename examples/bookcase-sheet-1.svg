@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1028 540" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">Bookcase parts on one 96 × 48 in sheet</title>
+<desc id="d">Two 64 in sides, a top, a bottom, four shelves and three rails in four strips. The unlabeled areas are offcuts.</desc>
+<rect width="1028" height="540" fill="#ffffff"/>
+<g fill="none" stroke="#5b6470" stroke-width="1.5">
+<path d="M52 30H1012M52 24v12M1012 24v12M34 44V524M28 44h12M28 524h12"/></g>
+<g fill="#2b3138" font-size="16" text-anchor="middle">
+<rect x="440" y="18" width="184" height="22" fill="#ffffff"/><text x="532" y="35">96 in, along the grain</text>
+<g transform="translate(34 284) rotate(-90)"><rect x="-30" y="-10" width="60" height="20" fill="#ffffff"/><text y="6">48 in</text></g></g>
+<rect x="52" y="44" width="960" height="480" fill="#eceff2" stroke="#2b3138" stroke-width="2"/>
+<rect x="54.5" y="46.5" width="640" height="115" fill="#f4dfb8" stroke="#8a6326"/>
+<text text-anchor="middle" fill="#2b1d06" x="374.5" y="100" font-size="19" font-weight="700">1. Side<tspan x="374.5" dy="25" font-size="17" font-weight="400">64 × 11 1/2 in</tspan></text>
+<rect x="695.75" y="46.5" width="285.625" height="115" fill="#f4dfb8" stroke="#8a6326"/>
+<text text-anchor="middle" fill="#2b1d06" x="838.562" y="100" font-size="19" font-weight="700">3. Top<tspan x="838.562" dy="25" font-size="17" font-weight="400">28 9/16 × 11 1/2 in</tspan></text>
+<rect x="54.5" y="162.75" width="640" height="115" fill="#f4dfb8" stroke="#8a6326"/>
+<text text-anchor="middle" fill="#2b1d06" x="374.5" y="216.25" font-size="19" font-weight="700">2. Side<tspan x="374.5" dy="25" font-size="17" font-weight="400">64 × 11 1/2 in</tspan></text>
+<rect x="695.75" y="162.75" width="285.625" height="115" fill="#f4dfb8" stroke="#8a6326"/>
+<text text-anchor="middle" fill="#2b1d06" x="838.562" y="216.25" font-size="19" font-weight="700">4. Bottom<tspan x="838.562" dy="25" font-size="17" font-weight="400">28 9/16 × 11 1/2 in</tspan></text>
+<rect x="54.5" y="279" width="285.625" height="115" fill="#f4dfb8" stroke="#8a6326"/>
+<text text-anchor="middle" fill="#2b1d06" x="197.312" y="332.5" font-size="19" font-weight="700">5. Fixed shelf<tspan x="197.312" dy="25" font-size="17" font-weight="400">28 9/16 × 11 1/2 in</tspan></text>
+<rect x="341.375" y="279" width="285.625" height="115" fill="#f4dfb8" stroke="#8a6326"/>
+<text text-anchor="middle" fill="#2b1d06" x="484.188" y="332.5" font-size="19" font-weight="700">6. Fixed shelf<tspan x="484.188" dy="25" font-size="17" font-weight="400">28 9/16 × 11 1/2 in</tspan></text>
+<rect x="628.25" y="279" width="285.625" height="115" fill="#f4dfb8" stroke="#8a6326"/>
+<text text-anchor="middle" fill="#2b1d06" x="771.062" y="332.5" font-size="19" font-weight="700">7. Fixed shelf<tspan x="771.062" dy="25" font-size="17" font-weight="400">28 9/16 × 11 1/2 in</tspan></text>
+<rect x="54.5" y="395.25" width="285.625" height="115" fill="#f4dfb8" stroke="#8a6326"/>
+<text text-anchor="middle" fill="#2b1d06" x="197.312" y="448.75" font-size="19" font-weight="700">8. Fixed shelf<tspan x="197.312" dy="25" font-size="17" font-weight="400">28 9/16 × 11 1/2 in</tspan></text>
+<rect x="341.375" y="475.875" width="285.625" height="34.375" fill="#f4dfb8" stroke="#8a6326"/>
+<text text-anchor="middle" fill="#2b1d06" x="484.188" y="498.062" font-size="15"><tspan font-weight="700">9. Toe rail</tspan> 28 9/16 × 3 7/16 in</text>
+<rect x="341.375" y="440.25" width="285.625" height="34.375" fill="#f4dfb8" stroke="#8a6326"/>
+<text text-anchor="middle" fill="#2b1d06" x="484.188" y="462.438" font-size="15"><tspan font-weight="700">10. Lower back rail</tspan> 28 9/16 × 3 7/16 in</text>
+<rect x="341.375" y="404.625" width="285.625" height="34.375" fill="#f4dfb8" stroke="#8a6326"/>
+<text text-anchor="middle" fill="#2b1d06" x="484.188" y="426.812" font-size="15"><tspan font-weight="700">11. Upper back rail</tspan> 28 9/16 × 3 7/16 in</text>
+</svg>
