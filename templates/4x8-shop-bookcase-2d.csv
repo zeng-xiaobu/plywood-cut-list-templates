@@ -1,0 +1,8 @@
+Label,Length,Width,Qty,GrainLock,Material,Notes
+Side,64,11.5,2,TRUE,3/4 in plywood (23/32 in actual),Full height on a 30 in wide case. Run grain vertically. Band the front edge.
+Top,28.5625,11.5,1,TRUE,3/4 in plywood (23/32 in actual),Flush with the side tops. Butt between sides. Band the front edge.
+Bottom,28.5625,11.5,1,TRUE,3/4 in plywood (23/32 in actual),Set underside 3 7/16 in above the floor on the two lower rails. Band the front edge.
+Fixed shelf,28.5625,11.5,4,TRUE,3/4 in plywood (23/32 in actual),Butt between sides. Use an 11 1/4 in spacer for all five openings. Band the front edge.
+Toe rail,28.5625,3.4375,1,TRUE,3/4 in plywood (23/32 in actual),Stand upright under bottom with front face set back 2 in. No banding.
+Lower back rail,28.5625,3.4375,1,FALSE,3/4 in plywood (23/32 in actual),Stand upright under bottom flush with rear edges. No banding.
+Upper back rail,28.5625,3.4375,1,FALSE,3/4 in plywood (23/32 in actual),Stand upright just below top flush with rear edges. Open back. No banding.

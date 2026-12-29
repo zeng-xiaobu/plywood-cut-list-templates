@@ -1,0 +1,8 @@
+Label,Length,Width,Qty,GrainLock,Material,Notes
+Side,450,400,2,TRUE,18 mm plywood (18 mm actual),Full height. Case is 500 W x 450 H x 418 D mm with applied back. Band front edges.
+Top and bottom,464,400,2,TRUE,18 mm plywood (18 mm actual),Butt between sides at 500 - 2 x 18 mm. Clear opening is 464 x 414 mm. Band front edges.
+Back,500,450,1,TRUE,18 mm plywood (18 mm actual),Apply over full rear face without a rabbet. Depth is 400 + 18 mm. No banding.
+Drawer face,460,204,2,TRUE,18 mm plywood (18 mm actual),Inset fronts with a 2 mm gap at all edges and between faces. Leave edges bare to preserve gaps.
+Drawer side,350,150,4,TRUE,18 mm plywood (18 mm actual),Two per drawer for 350 mm slides with 13 mm clearance per side. Box width is 438 mm. No banding.
+Drawer front and back,402,150,4,TRUE,18 mm plywood (18 mm actual),Butt between drawer sides at 438 - 2 x 18 mm. Set box behind the 18 mm face. No banding.
+Drawer bottom,438,350,2,FALSE,18 mm plywood (18 mm actual),Apply below each box. Center the 168 mm high assembly behind the face. No banding.

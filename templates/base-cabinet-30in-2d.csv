@@ -1,0 +1,8 @@
+Label,Length,Width,Qty,GrainLock,Material,Notes
+Side,34.5,23.75,2,TRUE,3/4 in plywood (23/32 in actual),Full sides to floor. Outside 30 W x 34 1/2 H x 24 D in with applied back. Band front edges.
+Bottom,28.5625,23.75,1,TRUE,3/4 in plywood (23/32 in actual),Between sides at 30 - 2 x 23/32 = 28 9/16 in. Underside 4 in above floor. Band front edge.
+Front stretcher,28.5625,4,1,TRUE,3/4 in plywood (23/32 in actual),Lay flat between sides flush with top and front. Band front edge.
+Rear stretcher,28.5625,4,1,FALSE,3/4 in plywood (23/32 in actual),Lay flat between sides flush with top and rear. No banding.
+Toe kick,28.5625,4,1,TRUE,3/4 in plywood (23/32 in actual),Stand upright below bottom with face 3 in behind front edges. No side notches. No banding.
+Adjustable shelf,28.5,22.5,1,TRUE,3/4 in plywood (23/32 in actual),Allow 1/32 in at each side for shelf pins. Set back 1 1/4 in from front. Band front edge.
+Back,34.5,30,1,TRUE,1/4 in plywood (1/4 in actual),Apply over the full rear face without a rabbet. Depth is 23 3/4 + 1/4 = 24 in. No banding.
